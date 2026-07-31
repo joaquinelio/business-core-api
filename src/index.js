@@ -1,5 +1,5 @@
 
-import { Customer } from "./customer.js"
+import { Customer } from "./domain/customer.js"
 import { CustomerRepository } from "./repositories/customer-repository.js"
 
 const repository = new CustomerRepository()

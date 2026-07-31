@@ -19,7 +19,6 @@ export class CustomerRepository {
     update(customer) {
 
         requireId(customer?.id)
-
         if (!customer) {
             throw new Error("Customer is required")
         }  
@@ -49,6 +48,7 @@ export class CustomerRepository {
         if (index === -1) {
             throw new Error("Customer not found")
         }
+        customer = this.#customers[index]
         this.#customers.splice(index, 1)
     }
 }
